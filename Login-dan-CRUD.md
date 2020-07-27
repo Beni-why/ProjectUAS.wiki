@@ -1,3 +1,6 @@
+Sedikit penjelasan tentang angular dan codeigniter
+Angular adalah AngularJS adalah open source web application framework. Ini awalnya dikembangkan tahun 2009 oleh Misko Hevery dan Adam Abrons. dan sekarang dikelola oleh Google. Sedangkan codeigniter adalah aplikasi sumber terbuka yang berupa kerangka kerja PHP dengan model MVC untuk membangun situs web dinamis dengan menggunakan PHP. CodeIgniter memudahkan pengembang web untuk membuat aplikasi web dengan cepat dan mudah dibandingkan dengan membuatnya dari awal.
+
 pertama kita membuat folder TugasAkhirSemester melalui command line(cmd) dengan perintah ng new TugasAkhirSemester,nama folder tidak boleh mengunakan garis bawah.
 
 kemudian akan muncul Would you like to add Angular routing? (y/N).
