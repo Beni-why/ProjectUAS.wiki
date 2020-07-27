@@ -114,7 +114,8 @@ selanjutnya kita akan membuat CRUD di bagian projectuasnya
 Memasukkan modul komponen Material Desain kedalam modul app.module.ts Buka file app.module.ts dan tambahkan import {MatToolbarModule} from '@angular/material/toolbar'; dan MatToolbarModule seperti pada kode program berikut:
 
 ![4](https://user-images.githubusercontent.com/62318591/79060835-d6071500-7cb3-11ea-9429-3d20753352b6.PNG)
-selanjutnya buka app.component.html kemudian tambah kode program seperti berikut,tampilan ini di gunakan untuk mengubah tampilan utama pada web buku alamat.
+
+selanjutnya buka buku-alamat.component.html kemudian tambah kode program seperti berikut,tampilan ini di gunakan untuk mengubah tampilan utama pada web buku alamat.
 
 ![5](https://user-images.githubusercontent.com/62318591/79060836-d7d0d880-7cb3-11ea-8a17-404b87fe5bba.PNG)
 
