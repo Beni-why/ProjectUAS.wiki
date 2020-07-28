@@ -353,10 +353,20 @@ untuk contoh tampilan awal dari web adalah seperti berikut :
 
 
 Untuk tutorial membuat rest api pertama kita buat dulu database yang akan kita gunakan,dan buat tabel alamat di dalamnya seperti tampilan berikut:
-20
+
+![20](https://user-images.githubusercontent.com/62318591/88642553-d6081500-d0ea-11ea-916b-f5f1163b0d0d.PNG)
+
 Kemudian buka file code igniter yang sudah kita download sebelumnya,kemudian buka folder app > kemudian folder config > buka file database.php dan ubah menjadi seperti berikut:
-21
+
+![21](https://user-images.githubusercontent.com/62318591/88642557-d7394200-d0ea-11ea-97a5-46bcfc00d451.PNG)
+
 Disini akan menghubungkan ke database
 Seelanjutnya kita buat fungsi CRUD nya di dalam folder controller,buatlah controller dengan nama Api.php,dan ketikan coding seperti berikut:
-22
-Ketika kita akan membuat validasi login,kita juga perlu membuat controller login juga,
+
+
+![22](https://user-images.githubusercontent.com/62318591/88642546-d30d2480-d0ea-11ea-959c-3eff94f86b1c.PNG)
+
+Ketika kita akan membuat validasi login,kita juga perlu membuat controller login juga,jadi fungsi rest api disini sebagai jembatan dari aplikasi web yang kita buat dengan databasenya.
+
+
+
