@@ -352,3 +352,11 @@ untuk contoh tampilan awal dari web adalah seperti berikut :
 ![46](https://user-images.githubusercontent.com/62318591/88561222-5120eb00-d059-11ea-9db9-bd5b28c13e41.PNG)
 
 
+Untuk tutorial membuat rest api pertama kita buat dulu database yang akan kita gunakan,dan buat tabel alamat di dalamnya seperti tampilan berikut:
+20
+Kemudian buka file code igniter yang sudah kita download sebelumnya,kemudian buka folder app > kemudian folder config > buka file database.php dan ubah menjadi seperti berikut:
+21
+Disini akan menghubungkan ke database
+Seelanjutnya kita buat fungsi CRUD nya di dalam folder controller,buatlah controller dengan nama Api.php,dan ketikan coding seperti berikut:
+22
+Ketika kita akan membuat validasi login,kita juga perlu membuat controller login juga,
