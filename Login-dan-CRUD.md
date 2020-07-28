@@ -349,6 +349,12 @@ Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah me
 
 untuk contoh tampilan awal dari web adalah seperti berikut :
 
+untuk masuk gunakan email beniwahyono@gmail.com
+
+![log](https://user-images.githubusercontent.com/62318591/88645361-39477680-d0ee-11ea-8471-55fa1047f640.PNG)
+
+sedangkan tampilan setelah masuk adalah seperti berikut:
+
 ![46](https://user-images.githubusercontent.com/62318591/88561222-5120eb00-d059-11ea-9db9-bd5b28c13e41.PNG)
 
 
